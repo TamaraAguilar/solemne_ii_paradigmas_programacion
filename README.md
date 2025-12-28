@@ -1,7 +1,5 @@
 # SISTEMA DE GESTIÓN DE VEHÍCULOS
 
----
-
 ## 📋 DESCRIPCIÓN
 
 Este proyecto implementa un sistema completo de gestión de vehículos que demuestra:
